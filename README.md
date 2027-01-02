@@ -22,3 +22,11 @@ Run from the project root:
 	bash scripts/analyze-demo.sh
 
 The report is saved in reports/demo-errors.txt
+
+## Own log analysis
+
+It is run from 
+
+	bash scripts/analyze-log.sh
+
+The script reads logs/database.log file for ERROR messages and the report is saved in reports/errors.txt
